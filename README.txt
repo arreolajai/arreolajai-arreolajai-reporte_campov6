@@ -1,14 +1,13 @@
-PROJECT CONTROL 360 V5.3 PWA
+PROJECT CONTROL 360 V5.4 - PARCHE PWA
 
-Publicar TODO el contenido de esta carpeta en la raíz del repositorio GitHub Pages:
-index.html
-manifest.webmanifest
-sw.js
-icons/
-.nojekyll
+Este paquete corrige sw.js. No incluye index.html ni reemplaza la aplicación completa.
 
-Luego abra la URL HTTPS publicada.
-En PROJECT CONTROL 360 seleccione Instalar > Instalar PROJECT CONTROL 360.
-Windows/Android: Chrome o Edge.
-iPhone/iPad: Safari > Compartir > Agregar a pantalla de inicio.
-No pruebe instalación en una ventana Incógnito.
+1. Haz respaldo JSON de tus datos.
+2. En tu repositorio GitHub existente, reemplaza sw.js y manifest.webmanifest con estos archivos.
+3. Conserva index.html y los tres iconos PNG existentes.
+4. Haz commit y espera GitHub Pages.
+5. Recarga con Ctrl+Shift+R. En Application > Service Workers usa Update si es necesario.
+6. Comprueba que desaparezca el error chrome-extension de Console.
+7. Prueba Instalar. La corrección del error no garantiza que Chrome ofrezca beforeinstallprompt.
+
+No uses Clear site data ni borres IndexedDB.
